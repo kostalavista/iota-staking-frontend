@@ -1,0 +1,13 @@
+export { default as ArrowDownIcon } from './assets/arrow-down.svg?react';
+export { default as IotaWalletIcon } from './assets/iota-wallet.svg?react';
+export { default as NightlyWalletIcon } from './assets/nightly-wallet.svg?react';
+export { default as CopyIcon } from './assets/copy.svg?react';
+export { default as SuccessCopyIcon } from './assets/success-copy.svg?react';
+export { default as IotaTokenIcon } from './assets/iota-token.svg?react';
+export { default as StIotaTokenIcon } from './assets/st-iota-token.svg?react';
+export { default as PlusIcon } from './assets/plus.svg?react';
+export { default as ExternalLinkIcon } from './assets/external-link.svg?react';
+export { default as ArrowRightIcon } from './assets/arrow-right.svg?react';
+export { default as SuccessIcon } from './assets/success.svg?react';
+export { default as CloseIcon } from './assets/close.svg?react';
+export { default as LogoIcon } from './assets/logo.svg?react';
